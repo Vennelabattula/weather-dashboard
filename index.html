@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Intelligence Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>🌤 Weather Intelligence Dashboard</h1>
+
+<button id="theme-toggle">
+🌙
+</button>
+
+</header>
+
+<div class="search-section">
+
+<input
+type="text"
+id="city-input"
+placeholder="Enter City Name">
+
+<button id="search-btn">
+
+Search
+
+</button>
+
+</div>
+
+<div id="loader" class="loader hidden">
+
+Loading Weather...
+
+</div>
+
+<div id="error-message"></div>
+
+<section class="stats-grid">
+
+<div class="card">
+
+<h3>Temperature</h3>
+
+<p id="temp">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Humidity</h3>
+
+<p id="humidity">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Wind Speed</h3>
+
+<p id="wind">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Pressure</h3>
+
+<p id="pressure">--</p>
+
+</div>
+
+</section>
+
+<section class="weather-main">
+
+<div class="weather-card">
+
+<h2 id="city-name">
+
+Search a city
+
+</h2>
+
+<img id="weather-icon">
+
+<p id="weather-condition"></p>
+
+<p id="feels-like"></p>
+
+<p id="visibility"></p>
+
+<p id="sunrise"></p>
+
+<p id="sunset"></p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Recent Searches</h2>
+
+<div id="history">
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
